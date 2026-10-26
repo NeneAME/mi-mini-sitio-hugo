@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ .Title }}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 45px auto;
+            padding: 0 20px;
+            line-height: 1.8;
+            color: #222;
+        }
+        article {
+            padding: 28px;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+        }
+        h1, h2 { color: #174a7e; }
+        a { color: #0866cc; }
+    </style>
+</head>
+<body>
+    <article>
+        <h1>{{ .Title }}</h1>
+        <p>Práctica P1.2 · Hugo</p>
+        <hr>
+        {{ .Content }}
+        <p><a href="/">Volver a la página principal</a></p>
+    </article>
+</body>
+</html>
