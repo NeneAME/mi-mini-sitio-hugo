@@ -1,3 +1,7 @@
-baseURL: "http://localhost:1313/"
+baseURL: "https://neneame.github.io/mini-sitio-hugo/"
 languageCode: "es-es"
 title: "Mi sitio web - 2 ASIR"
+publishDir: "."
+disableKinds:
+  - taxonomy
+  - term
