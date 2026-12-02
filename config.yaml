@@ -1,0 +1,9 @@
+baseURL: "https://neneame.github.io/mi-mini-sitio-hugo/"
+languageCode: "es-es"
+title: "Mi sitio web práctico - 2º ASIR"
+publishDir: "."
+disableKinds:
+  - taxonomy
+  - term
+params:
+  description: "Ejercicio de publicación con Hugo y GitHub Pages (IAW - 2º ASIR)"
