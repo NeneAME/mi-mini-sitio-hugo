@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ .Site.Title }}</title>
+    <meta name="description" content="{{ .Site.Params.description }}">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background: #f4f6f9;
+            color: #222;
+            line-height: 1.7;
+        }
+        header, main, footer {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+        }
+        nav a { margin-right: 15px; font-weight: bold; text-decoration: none; color: #0866cc; }
+        h1, h2 { color: #174a7e; }
+        a { color: #0866cc; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>{{ .Site.Title }}</h1>
+    <p>{{ .Site.Params.description }}</p>
+    <nav>
+        <a href="{{ .Site.Home.RelPermalink }}">Inicio</a>
+        <a href="{{ "sobre-mi/" | relURL }}">Sobre mí</a>
+        <a href="{{ "posts/" | relURL }}">Blog</a>
+        <a href="https://github.com/NeneAME" target="_blank" rel="noopener">Mi perfil de GitHub</a>
+    </nav>
+</header>

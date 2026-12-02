@@ -1,0 +1,10 @@
+{{ partial "head.html" . }}
+<main>
+    <h2>{{ .Title }}</h2>
+    <ul>
+    {{ range .Pages }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ end }}
+    </ul>
+</main>
+{{ partial "footer.html" . }}
