@@ -3,26 +3,31 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
-    <loc>https://neneame.github.io/mini-sitio-hugo/</loc>
+    <loc>https://neneame.github.io/mi-mini-sitio-hugo/</loc>
+    <lastmod>2026-11-05T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://neneame.github.io/mi-mini-sitio-hugo/sobre-mi/</loc>
+    <lastmod>2026-11-05T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://neneame.github.io/mi-mini-sitio-hugo/posts/mi-primera-pagina/</loc>
     <lastmod>2026-10-26T17:00:00+01:00</lastmod>
   </url>
   
   <url>
-    <loc>https://neneame.github.io/mini-sitio-hugo/posts/mi-primera-pagina/</loc>
+    <loc>https://neneame.github.io/mi-mini-sitio-hugo/posts/</loc>
     <lastmod>2026-10-26T17:00:00+01:00</lastmod>
   </url>
   
   <url>
-    <loc>https://neneame.github.io/mini-sitio-hugo/posts/</loc>
-    <lastmod>2026-10-26T17:00:00+01:00</lastmod>
+    <loc>https://neneame.github.io/mi-mini-sitio-hugo/categories/</loc>
   </url>
   
   <url>
-    <loc>https://neneame.github.io/mini-sitio-hugo/categories/</loc>
-  </url>
-  
-  <url>
-    <loc>https://neneame.github.io/mini-sitio-hugo/tags/</loc>
+    <loc>https://neneame.github.io/mi-mini-sitio-hugo/tags/</loc>
   </url>
   
 </urlset>

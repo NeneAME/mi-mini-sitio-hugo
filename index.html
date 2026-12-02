@@ -1,17 +1,16 @@
-	
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
 	<meta name="generator" content="Hugo 0.68.3" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mi sitio web - 2 ASIR</title>
+    <title>Mi sitio web práctico - 2º ASIR</title>
+    <meta name="description" content="Ejercicio de publicación con Hugo y GitHub Pages (IAW - 2º ASIR)">
     <style>
         body {
             font-family: Arial, sans-serif;
             max-width: 850px;
-            margin: 50px auto;
+            margin: 40px auto;
             padding: 0 20px;
             background: #f4f6f9;
             color: #222;
@@ -23,48 +22,37 @@
             margin-bottom: 20px;
             border-radius: 12px;
         }
+        nav a { margin-right: 15px; font-weight: bold; text-decoration: none; color: #0866cc; }
         h1, h2 { color: #174a7e; }
         a { color: #0866cc; }
-        .boton {
-            display: inline-block;
-            padding: 10px 16px;
-            background: #174a7e;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-        }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Mi sitio web - 2 ASIR</h1>
-        <p>Mi primer sitio web creado con Hugo</p>
-    </header>
+<header>
+    <h1>Mi sitio web práctico - 2º ASIR</h1>
+    <p>Ejercicio de publicación con Hugo y GitHub Pages (IAW - 2º ASIR)</p>
+    <nav>
+        <a href="/mi-mini-sitio-hugo/">Inicio</a>
+        <a href="/mi-mini-sitio-hugo/sobre-mi/">Sobre mí</a>
+        <a href="/mi-mini-sitio-hugo/posts/">Blog</a>
+        <a href="https://github.com/NeneAME" target="_blank" rel="noopener">Mi perfil de GitHub</a>
+    </nav>
+</header>
 
-    <main>
-        <h2>Sobre mí</h2>
-        <p>Soy estudiante de ASIR y estoy aprendiendo a crear y desplegar sitios web.</p>
-        <p>En esta práctica estoy trabajando con Hugo, HTML, Markdown y Git.</p>
+<main>
+    <h2>Inicio</h2>
+    <p>Bienvenido a mi sitio web personal.</p>
 
-        <p>
-            <a class="boton"
-               href="https://github.com/NeneAME"
-               target="_blank"
-               rel="noopener noreferrer">
-               Mi perfil de GitHub
-            </a>
-        </p>
-
-        <h2>Mi primera página</h2>
-        <p>
-            <a href="/posts/mi-primera-pagina/">
-                Leer mi primera página con Hugo
-            </a>
-        </p>
-    </main>
-
-    <footer>
-        <p>Práctica P1.2 · Implantación de Aplicaciones Web · 2.º ASIR</p>
-    </footer>
+    <h3>Últimas entradas del blog</h3>
+    <ul>
+    
+        <li><a href="/mi-mini-sitio-hugo/posts/mi-primera-pagina/">Mi primera página con Hugo</a></li>
+    
+    </ul>
+</main>
+<footer>
+    <p>Publicado con Hugo y GitHub Pages · Alejandro Martín (<a href="https://github.com/NeneAME" target="_blank" rel="noopener">@NeneAME</a>)</p>
+</footer>
 </body>
 </html>
+

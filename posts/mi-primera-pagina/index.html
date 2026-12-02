@@ -1,33 +1,46 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mi primera página con Hugo</title>
+    <title>Mi sitio web práctico - 2º ASIR</title>
+    <meta name="description" content="Ejercicio de publicación con Hugo y GitHub Pages (IAW - 2º ASIR)">
     <style>
         body {
             font-family: Arial, sans-serif;
-            max-width: 800px;
-            margin: 45px auto;
+            max-width: 850px;
+            margin: 40px auto;
             padding: 0 20px;
-            line-height: 1.8;
+            background: #f4f6f9;
             color: #222;
+            line-height: 1.7;
         }
-        article {
-            padding: 28px;
-            border: 1px solid #ddd;
+        header, main, footer {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
             border-radius: 12px;
         }
+        nav a { margin-right: 15px; font-weight: bold; text-decoration: none; color: #0866cc; }
         h1, h2 { color: #174a7e; }
         a { color: #0866cc; }
     </style>
 </head>
 <body>
+<header>
+    <h1>Mi sitio web práctico - 2º ASIR</h1>
+    <p>Ejercicio de publicación con Hugo y GitHub Pages (IAW - 2º ASIR)</p>
+    <nav>
+        <a href="/mi-mini-sitio-hugo/">Inicio</a>
+        <a href="/mi-mini-sitio-hugo/sobre-mi/">Sobre mí</a>
+        <a href="/mi-mini-sitio-hugo/posts/">Blog</a>
+        <a href="https://github.com/NeneAME" target="_blank" rel="noopener">Mi perfil de GitHub</a>
+    </nav>
+</header>
+
+<main>
     <article>
-        <h1>Mi primera página con Hugo</h1>
-        <p>Práctica P1.2 · Hugo</p>
-        <hr>
+        <h2>Mi primera página con Hugo</h2>
         <h1 id="mi-primera-página-con-hugo">Mi primera página con Hugo</h1>
 <p>Esta es mi primera página de contenido creada con Hugo para la práctica P1.2 de Implantación de Aplicaciones Web.</p>
 <h2 id="qué-estoy-aprendiendo">¿Qué estoy aprendiendo?</h2>
@@ -41,7 +54,11 @@
 <h2 id="conclusión">Conclusión</h2>
 <p>Con esta práctica he aprendido a crear una página web sencilla y a ejecutarla en un servidor local utilizando Hugo.</p>
 
-        <p><a href="/">Volver a la página principal</a></p>
     </article>
+</main>
+<footer>
+    <p>Publicado con Hugo y GitHub Pages · Alejandro Martín (<a href="https://github.com/NeneAME" target="_blank" rel="noopener">@NeneAME</a>)</p>
+</footer>
 </body>
 </html>
+

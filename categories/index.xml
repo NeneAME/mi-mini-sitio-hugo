@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Categories on Mi sitio web - 2 ASIR</title>
-    <link>https://neneame.github.io/mini-sitio-hugo/categories/</link>
-    <description>Recent content in Categories on Mi sitio web - 2 ASIR</description>
+    <title>Categories on Mi sitio web práctico - 2º ASIR</title>
+    <link>https://neneame.github.io/mi-mini-sitio-hugo/categories/</link>
+    <description>Recent content in Categories on Mi sitio web práctico - 2º ASIR</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>es-es</language>
     
-	<atom:link href="https://neneame.github.io/mini-sitio-hugo/categories/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="https://neneame.github.io/mi-mini-sitio-hugo/categories/index.xml" rel="self" type="application/rss+xml" />
     
     
   </channel>
